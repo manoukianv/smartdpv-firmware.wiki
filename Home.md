@@ -1,4 +1,5 @@
 # First Steps
+* **NEVER CONNECT A BATTERY ON THE CONTROLLER IF MOTOR WIRE ARE NOT SOLDERING AND SAFETY, YOU WILL BURN IT IMMEDIATELY**
 * You received your kit : [[Quick install guide (and store serial key)|First Steps]]
 * Desktop overview : [[video tutorial|video tutorial]]
 
