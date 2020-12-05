@@ -11,7 +11,7 @@ We suggest you to keep the serial in a safe place.
 To check if you are in demo mode : plug the usb cable and click on connect on the desktop.
 ** If you see a red alert in the right "demo mode", there is an issue with the serial key (missing or wrong)
 
-# Backup/Restore serial
+# Backup/Restore serial key
 
 If you need video tutorial on basic desktop, [[Click here|Video tutorial]]
 
