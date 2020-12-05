@@ -1,8 +1,15 @@
 # Troubleshooting
 
 ## During my dive the DPV stop after 5min and restart only 20min
-This is a correct functionnality : you are in demo mode.
+This is a correct functionality : you are in demo mode.
 [[Check the serial management wiki page|HowTo Manage Serial Keys]]
+
+## I change setup in SmartDpv tabs but nothing appends
+You have to reboot the controller with the "reboot" button to take into a count changes.
+
+## I setup my speed but motor spin at full speed when i want to check them
+This is the "Dive mode" in the SmartDPV tabs, uncheck it and reboot to test setup on the ground.
+** Don't dive with this option disable ! Go to dive = Check the Dive Mode, else speed are wrong underwater.
 
 # How To
 [[How to save/restore my serial number|HowTo Manage Serial Keys]]
