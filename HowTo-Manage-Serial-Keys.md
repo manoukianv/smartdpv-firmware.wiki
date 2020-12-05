@@ -40,4 +40,4 @@ If you need video tutorial on basic desktop, [[Click here|Video tutorial]]
 1. Enter the serial in the field "licence"
 1. Click on "Write Configuration"
 1. Click on reboot button
-1. Check after reconnect operation that the red alert "demo mode" disappear on the right.
+1. **Check after reconnect operation that the red alert "demo mode" disappear on the right**
