@@ -8,5 +8,6 @@ To setup you smartdpv controller, you need the deskstop software. You can used i
 * [[Deskstop software|https://www.dropbox.com/sh/qi0tl7l3nlzpr6e/AABoyMOFT1D758YW_ZPDfnN8a?dl=0]]
 * [[Firmware release|https://www.dropbox.com/sh/ormdt3srri212ap/AABlzFE8RyJQVw1c3rSyJWlUa?dl=0]]
 
-#FAQ
+## FAQ
+
 [[FAQ and Troubleshooting|FAQ]]
