@@ -1,5 +1,5 @@
 # First Steps
-* You received your kit : [[Quick Setup (and store serial key)|First Steps]]
+* You received your kit : [[Quick install guide (and store serial key)|First Steps]]
 * Desktop overview : [[video tutorial|video tutorial]]
 
 # Quick links
