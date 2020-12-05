@@ -1,1 +1,1 @@
-[SMARTDPV Facebook (contact community)](https://www.facebook.com/smart-dpv)
+[SMARTDPV Facebook (contact us)](https://www.facebook.com/smart-dpv)
