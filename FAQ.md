@@ -16,7 +16,7 @@ Go to dive = Check the Dive Mode, else speed are wrong underwater.
 This is an issue with the position sensor calibration. [Process a new calibration](https://youtu.be/kgkOI_NvDJc?t=107)
 
 ## I plug the USB cable, but can't connect
-You need to plug the main battery to power on the controller and wait few second to initialise the USB connector.
+You need to plug the main battery to power on the controller and wait few seconds to initialise the USB serial port.
 The usb cable didn't power the controller to protect your computer
 
 # How To
