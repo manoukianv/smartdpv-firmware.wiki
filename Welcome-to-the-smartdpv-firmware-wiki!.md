@@ -1,5 +1,3 @@
-Welcome to the smartdpv-firmware wiki!
-
 # Installation & documentation
 ## Documentation
 * [[Usage Condition|https://www.dropbox.com/s/bd9bgs0jei5p1jp/SmartDPV-UsageCondition_READ_FIRST_v1.1.pdf?dl=1]]
