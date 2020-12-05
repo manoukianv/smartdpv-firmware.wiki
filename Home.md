@@ -1,6 +1,6 @@
 # First Steps
-You received you kit : [[first step tuto|First Steps]]
-Desktop overview : [[video tutorial|video tutorial]]
+* You received you kit : [[Quick Setup|First Steps]]
+* Desktop overview : [[video tutorial|video tutorial]]
 
 # Quick links
 ## Documentation
