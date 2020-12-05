@@ -6,3 +6,4 @@ You just received your kit, you have several step to have fun
 1. [Connect to the controller](https://youtu.be/kgkOI_NvDJc?t=69)
 1. [Calibrate the sensor kit](https://youtu.be/kgkOI_NvDJc?t=107)
 
+Notes : If you have a Sierra or a Piranha DX DPV, you must drill a hole on the back of the motor to glue the magnet on the rotary shaft.
