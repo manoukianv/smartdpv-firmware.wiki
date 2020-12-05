@@ -1,4 +1,4 @@
-# [[First Step|FirstStep]]
+# [[First Step]]
 
 # Installation & Manual
 ## Documentation
