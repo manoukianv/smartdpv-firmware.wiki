@@ -1,6 +1,6 @@
 # Troubleshooting
 
-## During my dive the DPV stop after 5min and restart only 20min
+## During my dive the DPV stop after 5min and restart only 20min later
 This is a correct functionality : you are in demo mode.
 [[Check the serial management wiki page|HowTo Manage Serial Keys]]
 
