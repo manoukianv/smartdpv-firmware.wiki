@@ -11,6 +11,10 @@ You have to reboot the controller with the "reboot" button to take into a count 
 This is the "Dive mode" in the SmartDPV tabs, uncheck it and reboot to test setup on the ground.
 ** Don't dive with this option disable ! Go to dive = Check the Dive Mode, else speed are wrong underwater.
 
+## The motor don't spin clearly
+This is an issue with the position sensor calibration. [Process a new calibration](https://youtu.be/kgkOI_NvDJc?t=107)
+
+
 # How To
 [[How to save/restore my serial number|HowTo Manage Serial Keys]]
 
