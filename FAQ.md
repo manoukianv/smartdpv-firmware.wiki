@@ -1,4 +1,4 @@
-[[How to save my keys|HowTo-Save Key]]
+[[How to save/restore my serial number|HowTo-Manage Serial]]
 
 [[How to upgrade firmware|HowTo-Upgrade Firmware]]
 
