@@ -4,9 +4,9 @@ By default an unregistred product works is in demo mode : **it works only 5 min 
 Registration is check by the controller when it power on or during a reboot.
 
 When you received the product, the serial key is setup and demo mode disable.
-** YOU MUST KEEP IT IN SAFE PLACE.**
+**YOU MUST KEEP IT IN SAFE PLACE.**
 
-**This operation reset the serial**
+This operation reset the serial
 * Firmware upgrade
 * Restaure default settings
 
