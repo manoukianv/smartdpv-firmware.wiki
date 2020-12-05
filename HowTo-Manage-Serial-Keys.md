@@ -1,6 +1,7 @@
 # Serial key management
 
 By default an unregistred product works is in demo mode : **it works only 5 min and stop during 20min before restart.**
+Registration is check by the controller when it power on or during a reboot.
 
 When you received the product, the serial key is setup and demo mode disable.
 ** YOU MUST KEEP IT IN SAFE PLACE.**
@@ -11,6 +12,7 @@ When you received the product, the serial key is setup and demo mode disable.
 
 To check if you are in demo mode : 
 plug the usb cable and click on connect on the desktop.
+
 **If you see a red alert in the right "demo mode", there is an issue with the serial key (missing or wrong)**
 
 # Backup/Restore serial key
