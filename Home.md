@@ -4,8 +4,8 @@
 
 # Quick links
 ## Documentation
-* [[Usage Condition|https://www.dropbox.com/s/bd9bgs0jei5p1jp/SmartDPV-UsageCondition_READ_FIRST_v1.1.pdf?dl=1]]
-* [[Installation Manual|https://www.dropbox.com/sh/ormdt3srri212ap/AABlzFE8RyJQVw1c3rSyJWlUa?dl=1]]
+* [[Usage Condition|https://www.dropbox.com/s/bd9bgs0jei5p1jp/SmartDPV-UsageCondition_READ_FIRST_v1.1.pdf?dl=0]]
+* [[Installation Manual|https://www.dropbox.com/s/qafcnl1h3k1qiu7/SmartDPV-Sensor_InstallGuide_EN_v1.1.pdf?dl=0]]
 
 ## Tools and firmware
 To setup you smartdpv controller, you need the deskstop software. You can used it to update the controller with new release.
