@@ -5,3 +5,7 @@ There are 4 battery parameters that you can change in the desktop program. They 
 * Battery cut-off end : this is the value where the controller will stop powering the motor. It is made to protect the battery (even if the battery has a built-in management circuit). This parameter depends on the battery type.
 For a NiMh battery, is is recommend not to go below 1V per element. So for a Sierra 20V is the limit, for a Cuda it will be 35V.
 For a Lithium battery,  
+
+| Battery Type | Min. voltage | Max. voltage | Cut-off start | Cut-off end |
+| ------ | ----------- | ----------- | ----------- | ----------- |
+| Li 36V   | 0 | 0 | 0 | 0 |
