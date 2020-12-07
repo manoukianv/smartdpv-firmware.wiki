@@ -19,8 +19,10 @@ This is an issue with the position sensor calibration. [Process a new calibratio
 You need to plug the main battery to power on the controller and wait few seconds to initialise the USB serial port.
 The usb cable didn't power the controller to protect your computer
 
-## Are we not men?
-We are DEVO, D E V O.
+## How do I know which serial port to use?
+In Windows open a Powershell and type in this command :  `wmic path Win32_SerialPort Where "PNPDeviceID LIKE '%VID_0483%'" Get DeviceID`
+
+This will give you something like this : `DeviceID COM3` if you have a connected controller
 
 # How To
 [[How to save/restore my serial number|HowTo Manage Serial Keys]]
