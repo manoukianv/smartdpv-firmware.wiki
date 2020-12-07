@@ -1,19 +1,20 @@
-# Serial key management
+# License key management
 
-By default an unregistred product works is in demo mode : **it works only 5 min and stop during 20min before restart.**
-Registration is check by the controller when it power on or during a reboot.
+By default an unregistered product works in demo mode : **it works only 5 min and stops during 20min before restarting.**
+Registration is checked by the controller when it powers on or during a reboot.
 
-When you received the product, the serial key is setup and demo mode disable.
+When you receive the product, the license key is already entered and demo mode is disabled.
 **YOU MUST KEEP IT IN SAFE PLACE.**
 
-This operation reset the serial
+These operations reset the serial
 * Firmware upgrade
-* Restaure default settings
+* Restore default settings
+* Write configuration **before** Read Configuration
 
 To check if you are in demo mode : 
-plug the usb cable and click on connect on the desktop.
+Plug in the USB cable and click on connect on the desktop.
 
-**If you see a red alert in the right "demo mode", there is an issue with the serial key (missing or wrong)**
+**If you see a red alert in the right "demo mode", there is an issue with the license key (missing or wrong)**
 
 # Backup/Restore serial key
 
@@ -23,7 +24,7 @@ If you need video tutorial on basic desktop, [[Click here|Video tutorial]]
 1. Connect the battery to the controller
 1. Connect the USB cable
 1. Launch the Desktop
-   1. Select the correct serial Port on the left
+   1. Select the correct serial Port on the left ([[FAQ]])
    1. Click on connect
 1. Go to the SmartDPV tabs
 1. Click on "Read Config"
