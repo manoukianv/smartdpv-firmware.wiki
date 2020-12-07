@@ -37,6 +37,5 @@ Here are typical values for the battery parameters:
 | Battery type | Max Voltage | Cut-off start | Cut-off end |
 | ---- | ------- | ------- | ------- |
 | Li 36V | 0v | 0v | 0v |
-| ---- | ------- | ------- | ------- 
 | Li 36V | 0v | 0v | 0v |
 | Li 36V | 0v | 0v | 0v |
