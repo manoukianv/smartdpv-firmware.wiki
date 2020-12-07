@@ -8,8 +8,8 @@ It is not a bug, it is a feature : you are in demo mode.
 You have to reboot the controller with the "reboot" button to take into account changes.
 
 ## I setup my gears but motor spins at full speed when I want to check them
-This is the "Dive mode" in the SmartDPV tab, un-check it and reboot to test setup in air.
-**Don't dive with this option un-checked !** 
+This is the "Dive mode" in the SmartDPV tab, un-check it and reboot to test setup in air.  
+**Don't dive with this option un-checked !**  
 Go to dive = Check the Dive Mode, else gears are wrong underwater.
 
 ## The motor doesn't spin clearly
