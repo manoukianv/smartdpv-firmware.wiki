@@ -15,4 +15,5 @@ To setup you smartdpv controller, you need the deskstop software. You can used i
 
 ## FAQ
 
-[[FAQ and Troubleshooting|FAQ]]
+[[FAQ and Troubleshooting|FAQ]]  
+[[Temperature and battery parameters explained]]
