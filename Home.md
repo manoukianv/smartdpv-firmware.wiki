@@ -1,5 +1,5 @@
 # First Steps
-* **NEVER CONNECT A BATTERY ON THE CONTROLLER WHILE MOTOR WIRES ARE NOT SOLDERED AND SAFETY ISOLATED, YOU WILL BURN IT IMMEDIATELY**
+* **NEVER CONNECT A BATTERY ON THE CONTROLLER WHILE MOTOR WIRES ARE NOT SOLDERED AND SAFELY ISOLATED, YOU WILL BURN IT IMMEDIATELY**
 * You received your kit : [[Quick install guide (and store serial key)|First Steps]]
 * Desktop overview : [[video tutorial|video tutorial]]
 
