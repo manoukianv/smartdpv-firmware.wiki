@@ -34,3 +34,6 @@ Here are typical values for the battery parameters:
 * Cuda NiMh : 35V
 * PTB : 30V
 
+| Battery type | Max Voltage | Cut-off start | Cut-off end |
+| ---- | ------- | ------- | ------- |
+| Li 36V | 0v | 0v | 0v |
