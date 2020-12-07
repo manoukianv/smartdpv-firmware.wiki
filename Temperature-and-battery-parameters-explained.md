@@ -26,6 +26,6 @@ Here are some typical values for the battery parameters:
 | Sierra NiMh 24V | 26V | 22V | 20V |
 | Cuda NiMh 650 | 45V | 36V | 35V |
 | PTB 36V | 45V | 32V | 30V |
-| Generic Li 24V | 31V | 22V | 20V |
-| Generic Li 36V | 43V | 32V | 30V |
-| Generic Li 48V | 57V | 41.6V | 39V |
+| Generic Li 24V (7s) | 31V | 22V | 20V |
+| Generic Li 36V (10s) | 43V | 32V | 30V |
+| Generic Li 48V (13s) | 57V | 41.6V | 39V |
