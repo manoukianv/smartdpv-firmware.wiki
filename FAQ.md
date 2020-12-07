@@ -12,12 +12,15 @@ This is the "Dive mode" in the SmartDPV tabs, uncheck it and reboot to test setu
 **Don't dive with this option disable !** 
 Go to dive = Check the Dive Mode, else speed are wrong underwater.
 
-## The motor don't spin clearly
+## The motor doesn't spin clearly
 This is an issue with the position sensor calibration. [Process a new calibration](https://youtu.be/kgkOI_NvDJc?t=107)
 
 ## I plug the USB cable, but can't connect
 You need to plug the main battery to power on the controller and wait few seconds to initialise the USB serial port.
 The usb cable didn't power the controller to protect your computer
+
+## Are we not men?
+We are DEVO, D E V O.
 
 # How To
 [[How to save/restore my serial number|HowTo Manage Serial Keys]]
