@@ -20,22 +20,9 @@ If you let your DPV cooling down it will run again.
 ***
 **Remember** : always _Read Configuration_ before changing any parameter. _Write Configuration_ after changes.
 ***  
-Here are typical values for the battery parameters:
-> Maximum input voltage
-* Sierra NiMh : 26V
-* Cuda NiMh : 45V
-* PTB : 45V
-> Battery cut-off start:
-* Sierra NiMh : 22V
-* Cuda NiMh : 36V
-* PTB : 32V
-> Battery cut-off end:
-* Sierra NiMh : 20V
-* Cuda NiMh : 35V
-* PTB : 30V
-
+Here are some typical values for the battery parameters:
 | Battery type | Max Voltage | Cut-off start | Cut-off end |
 | ---- | ------- | ------- | ------- |
-| Li 36V | 0v | 0v | 0v |
-| Li 36V | 0v | 0v | 0v |
-| Li 36V | 0v | 0v | 0v |
+| Sierra NiMh | 26V | 22V | 20V |
+| Cuda NiMh | 45V | 36V | 35V |
+| PTB 36V | 45V | 32V | 30V |
