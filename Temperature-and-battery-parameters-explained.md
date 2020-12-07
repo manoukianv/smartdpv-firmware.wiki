@@ -15,3 +15,22 @@ Two temperature sensors are monitored, one on the controller (called MOSFET), th
 * Motor Start : the software will start to limit the power when the motor reaches this temperature.
 * Motor End : the motor will stop running.
 If you let your DPV cooling down it will run again.
+
+
+***
+**Remember** : always _Read Configuration_ before changing any parameter. _Write Configuration_ after changes.
+***  
+Here are typical values for the battery parameters:
+> Maximum input voltage
+* Sierra NiMh : 26V
+* Cuda NiMh : 45V
+* PTB : 45V
+> Battery cut-off start:
+* Sierra NiMh : 22V
+* Cuda NiMh : 36V
+* PTB : 32V
+> Battery cut-off end:
+* Sierra NiMh : 20V
+* Cuda NiMh : 35V
+* PTB : 30V
+
