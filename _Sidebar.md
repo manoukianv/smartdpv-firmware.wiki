@@ -1,3 +1,3 @@
 # Version française
 
-[Premiers pas](Premiers pas)
+[Premiers pas](https://github.com/manoukianv/smartdpv-firmware/wiki/Premiers-pas)
