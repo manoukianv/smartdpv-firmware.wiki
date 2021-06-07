@@ -28,4 +28,5 @@ Here are some typical values for the battery parameters:
 | PTB 36V | 45V | 32V | 30V |
 | Generic Li 24V (7s) | 31V | 22V | 20V |
 | Generic Li 36V (10s) | 43V | 32V | 30V |
+| Generic Li 43V (12s) | 57V | 39V | 36V |
 | Generic Li 48V (13s) | 57V | 41.6V | 39V |
