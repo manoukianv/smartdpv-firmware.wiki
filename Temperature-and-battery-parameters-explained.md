@@ -23,9 +23,9 @@ If you let your DPV cooling down it will run again.
 Here are some typical values for the battery parameters:
 | Battery type | Max Voltage | Cut-off start | Cut-off end |
 | ---- | ------- | ------- | ------- |
-| Sierra NiMh 40V | 26V | 22V | 20V |
+| Sierra NiMh 24V | 36V | 22V | 20V |
 | Cuda NiMh 650 | 50V | 36V | 35V |
-| PTB 36V | 45V | 32V | 30V |
+| PTB 36V | 50V | 32V | 30V |
 | Generic Li 24V (7s) | 31V | 22V | 20V |
 | Generic Li 36V (10s) | 45V | 32V | 30V |
 | Generic Li 39.6V (11s) | 57V | 35.2V | 33V |
